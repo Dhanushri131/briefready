@@ -67,3 +67,19 @@ Copy `.env.example` to `.env.local` and fill in only the providers you want to e
 - `OPENAI_API_KEY`
 - `OLLAMA_BASE_URL` (e.g. `http://localhost:11434`)
 - `SESSION_SECRET`
+# BriefReady
+
+### AI-Powered Freelancer Assistant
+
+🚀 Live Demo: https://briefready-navy-ten.vercel.app
+
+BriefReady is an AI-powered platform designed to help
+freelancers convert messy client conversations into
+clear and structured project briefs.
+
+## Features
+- AI-powered chatbot
+- Project requirement analysis
+- Feature recommendations
+- Colour palette suggestions
+- Project brief generation
